@@ -1,0 +1,72 @@
+{
+  "name": "@neabyte/snowflake",
+  "version": "0.1.0",
+  "description": "Fast distributed snowflake ID generator for all JavaScript runtimes",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "unbuild --minify",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "rm -rf dist && npm run build"
+  },
+  "keywords": [
+    "64-bit-id",
+    "bigint",
+    "bun",
+    "cross-runtime",
+    "deno",
+    "distributed-id",
+    "distributed-systems",
+    "esm",
+    "id-generation",
+    "javascript",
+    "jsr",
+    "machine-id",
+    "nodejs",
+    "npm-package",
+    "snowflake-id",
+    "time-ordered-id",
+    "twitter-snowflake",
+    "typescript",
+    "unique-id-generator",
+    "uuid-alternative"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "unbuild": "^3.6.1"
+  },
+  "author": {
+    "name": "NeaByteLab",
+    "email": "me@neabyte.com",
+    "url": "https://github.com/NeaByteLab"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NeaByteLab/Snowflake.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NeaByteLab/Snowflake/issues"
+  },
+  "homepage": "https://github.com/NeaByteLab/Snowflake#readme",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
